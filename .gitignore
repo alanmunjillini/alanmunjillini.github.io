@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.vercel
+.env*.local
+*.tsbuildinfo
+coverage
+.DS_Store
+/head_photo.jpg
+/resume_4_29.pdf
